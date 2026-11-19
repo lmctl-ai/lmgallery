@@ -42,6 +42,8 @@ def documents():
 
 {len(hosts)} scripting hosts, {len(examples)} runnable compositions: compute a result, then turn it into a picture.
 
+**Documentation:** [Quick reference](https://www.lmctl.com/tools/lmgallery/) · [LLM skill](https://www.lmctl.com/tools/lmgallery/skill.html) · [Guide](https://www.lmctl.com/tools/lmgallery/guide.html) · [Reference](https://www.lmctl.com/tools/lmgallery/reference.html)
+
 {grid(cards, 3)}
 
 Click a picture to explore its host. These are copied snapshots, credited in [image attribution](docs/ATTRIBUTION.md).

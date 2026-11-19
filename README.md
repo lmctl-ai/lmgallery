@@ -2,6 +2,8 @@
 
 16 scripting hosts, 50 runnable compositions: compute a result, then turn it into a picture.
 
+**Documentation:** [Quick reference](https://www.lmctl.com/tools/lmgallery/) · [LLM skill](https://www.lmctl.com/tools/lmgallery/skill.html) · [Guide](https://www.lmctl.com/tools/lmgallery/guide.html) · [Reference](https://www.lmctl.com/tools/lmgallery/reference.html)
+
 |  |  |  |
 | :---: | :---: | :---: |
 | <a href="https://github.com/lmctl-ai/lmplot"><img src="docs/images/host-lmplot.png" width="280" alt="Stellar spectra and the visible band"></a><br>**lmplot** — Plots and surfaces<br>[repo](https://github.com/lmctl-ai/lmplot) · [releases](https://github.com/lmctl-ai/lmplot/releases) | <a href="https://github.com/lmctl-ai/lmnum"><img src="docs/images/host-lmnum.gif" width="280" alt="A Lorenz trajectory, animated"></a><br>**lmnum** — Numerical computing<br>[repo](https://github.com/lmctl-ai/lmnum) · [releases](https://github.com/lmctl-ai/lmnum/releases) | <a href="https://github.com/lmctl-ai/lmfinance"><img src="docs/images/host-lmfinance.png" width="280" alt="A Heston implied-volatility surface"></a><br>**lmfinance** — Financial models<br>[repo](https://github.com/lmctl-ai/lmfinance) · [releases](https://github.com/lmctl-ai/lmfinance/releases) |
