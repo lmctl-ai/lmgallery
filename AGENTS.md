@@ -2,6 +2,14 @@
 
 lmgallery is a catalog of 50 runnable multi-host compositions (`examples/*.lms`): compute a result with one lmctl host, draw or publish it with another. The root README gallery is generated.
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmgallery
+depends_on: lmctl-ai/lmbio, lmctl-ai/lmcad, lmctl-ai/lmcell, lmctl-ai/lmctl, lmctl-ai/lmfinance, lmctl-ai/lmmolecule, lmctl-ai/lmnum, lmctl-ai/lmoffice, lmctl-ai/lmparticle, lmctl-ai/lmpdf, lmctl-ai/lmphysics, lmctl-ai/lmplot, lmctl-ai/lmspace, lmctl-ai/lmvideo, lmctl-ai/lmweather
+```
+
+
 ## Start here
 
 Read `durable-memory/index.md` first (document map, how to add a composition, release notes), then only the chapters relevant to your task.
